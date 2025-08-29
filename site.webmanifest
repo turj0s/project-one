@@ -1,0 +1,26 @@
+{
+  "name": "Valentin Mor",
+  "short_name": "Valentin Mor",
+  "description": "Front-end developer based in Paris, France. I create motion-based websites focusing on both aestethics and performances.",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#000000",
+  "background_color": "#000000",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "start_url": "/",
+  "categories": ["entertainment", "lifestyle", "design"],
+  "lang": "en-US",
+  "dir": "ltr"
+}
